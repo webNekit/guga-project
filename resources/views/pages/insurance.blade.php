@@ -1,0 +1,7 @@
+<x-layout.app title="Страхование — HAVAL Volgograd">
+    @include('pages._layout-section', ['title' => 'Страхование', 'subtitle' => 'КАСКО и ОСАГО для вашего HAVAL.'])
+    <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap max-w-3xl">
+        <p class="text-secondary mb-6">Поможем подобрать оптимальную программу страхования при покупке автомобиля. Оформление в дилерском центре — без визита в страховую компанию.</p>
+        <livewire:callback-form />
+    </section>
+</x-layout.app>
